@@ -2,9 +2,13 @@
 
 A 7-page interactive Power BI report on medals, gender diversity and delegation efficiency.
 
-![Leaderboard](leaderboard.png)
-![Diversity](diversity.png)
-![Efficiency](efficiency.png)
+![Tokyo_Page_1](Tokyo_Page_1.png)
+![Tokyo_Page_2](Tokyo_Page_2.png)
+![Tokyo_Page_3](Tokyo_Page_3.png)
+![Tokyo_Page_4](Tokyo_Page_4.png)
+![Tokyo_Page_5](Tokyo_Page_5.png)
+![Tokyo_Page_6](Tokyo_Page_6.png)
+
 
 ## Data
 11,000+ athletes, 206 countries, 46 disciplines and 1,080 medals, modeled in 7 tables.
